@@ -1,25 +1,33 @@
 
-// CONTACT FORM FUNCTIONALITY
+// CONTACT FORM FUNCTIONALITY - WHATSAPP
 
 const contactForm = document.getElementById("contactForm");
 
 if (contactForm) {
 
-    const formResponse = document.getElementById("formResponse");
-
     contactForm.addEventListener("submit", function(event) {
 
         event.preventDefault();
 
-        const name = document.getElementById("name").value;
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const subject = document.getElementById("subject").value.trim();
+        const message = document.getElementById("message").value.trim();
 
-        if (formResponse) {
-            formResponse.textContent =
-                "Thank you, " + name +
-                "! Your message has been received successfully.";
-        }
+        const farmNumber = "256789726290";
 
-        contactForm.reset();
+        const whatsappMessage =
+            "Hello God's Grace Poultry Farm!" +
+            "\n\nCustomer Name: " + name +
+            "\nEmail Address: " + email +
+            "\nSubject: " + subject +
+            "\nMessage: " + message;
+
+        const whatsappURL =
+            "https://wa.me/" + farmNumber +
+            "?text=" + encodeURIComponent(whatsappMessage);
+
+        window.open(whatsappURL, "_blank");
 
     });
 

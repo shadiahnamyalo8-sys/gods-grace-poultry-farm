@@ -14,7 +14,7 @@ if (contactForm) {
         const subject = document.getElementById("subject").value.trim();
         const message = document.getElementById("message").value.trim();
 
-        const farmNumber = "256789726290";
+        const farmNumber = "256749983844";
 
         const whatsappMessage =
             "Hello God's Grace Poultry Farm!" +

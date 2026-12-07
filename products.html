@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products - God's Grace Poultry Farm</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>God's Grace Poultry Farm</h1>
+        <p>Quality Poultry, Affordable Prices!</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="products.html">Products</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <section class="products-intro">
+            <h2>Our Poultry Products</h2>
+            <p>
+                Welcome to God's Grace Poultry Farm. We supply fresh, healthy, and affordable 
+                poultry products directly from our farm in Mukono to homes, shops, and farmers.
+            </p>
+        </section>
+
+        <!-- INTERACTIVE POULTRY PRODUCT FINDER -->
+        <section class="product-finder">
+            <h2>Find the Right Product for You</h2>
+            <p>Click a product below to see how it fits your needs:</p>
+
+            <button onclick="findProduct('eggs')">Fresh Eggs</button>
+            <button onclick="findProduct('layers')">Mature Layers</button>
+            <button onclick="findProduct('broilers')">Broiler Chickens</button>
+            <button onclick="findProduct('manure')">Organic Chicken Manure</button>
+
+            <p id="productRecommendation"></p>
+        </section>
+
+        <!-- PRODUCTS LIST -->
+        <section class="product-container">
+
+            <!-- Fresh Eggs -->
+            <div class="product-card">
+                <img src="images/fresh-eggs.jpg"
+                     alt="Trays of fresh brown farm eggs stacked on green grass"
+                     class="product-image">
+                <h3>Fresh Eggs</h3>
+                <p>
+                    We supply fresh, clean farm eggs collected daily from our healthy laying hens.
+                </p>
+            </div>
+
+            <!-- Mature Layers -->
+            <div class="product-card">
+                <img src="images/mature-layers.jpg"
+                     alt="Healthy brown mature laying hens feeding outdoors on green grass"
+                     class="product-image">
+                <h3>Mature Layers</h3>
+                <p>
+                    We provide vaccinated, healthy mature layers ready for high egg production.
+                </p>
+            </div>
+
+            <!-- Broiler Chickens -->
+            <div class="product-card">
+                <img src="images/broiler-chickens.jpg"
+                     alt="Healthy white broiler chickens raised for quality meat"
+                     class="product-image">
+                <h3>Broiler Chickens</h3>
+                <p>
+                    We offer fast-growing, healthy broiler chickens raised for tender poultry meat.
+                </p>
+            </div>
+
+            <!-- Chicken Manure -->
+            <div class="product-card">
+                <img src="images/chicken-manure.jpg"
+                     alt="Sack of rich organic chicken manure beside thriving green garden crops"
+                     class="product-image">
+                <h3>Chicken Manure</h3>
+                <p>
+                    We supply nutrient-rich organic chicken manure ideal for boosting crop yields.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="products-message">
+            <h2>Interested in Our Products?</h2>
+            <p>
+    Contact us today to check current tray prices, make an enquiry, or place your order.
+</p>
+            <a href="contact.html" class="product-button">Contact Us</a>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 God's Grace Poultry Farm. All Rights Reserved.</p>
+        <p>Nasuuti Trading Centre, Mukono District, Uganda</p>
+        <p>Phone: 0756557330 | WhatsApp: 0749983844</p>
+        <p>Developed by: Namyalo Shadiah (Reg No: 2026-B071-23851) | Junior Web Developer at Wilmer Tech Digital Solutions</p>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

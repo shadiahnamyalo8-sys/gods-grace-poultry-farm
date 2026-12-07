@@ -1,0 +1,352 @@
+/* GENERAL PAGE STYLING */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFFFFF;
+    color: #245C35;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* HEADER & NAVIGATION */
+header {
+    background-color: #245C35;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    color: #F2BD38;
+    font-size: 32px;
+    margin: 0;
+}
+
+header p {
+    color: #FFFFFF;
+    font-size: 18px;
+    margin: 8px 0 0;
+}
+
+nav {
+    background-color: #19452A;
+    padding: 16px;
+    text-align: center;
+}
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    margin: 10px 15px;
+    font-weight: bold;
+    display: inline-block;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #F2BD38;
+}
+
+/* MAIN LAYOUT */
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+h2 {
+    color: #245C35;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #245C35;
+}
+
+p {
+    font-size: 16px;
+}
+
+/* SHARED BUTTONS */
+.product-button,
+.why-choose button,
+.product-finder button,
+.contact-form-section button {
+    display: inline-block;
+    background-color: #245C35;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 8px;
+    transition: 0.3s;
+}
+
+.product-button:hover,
+.why-choose button:hover,
+.product-finder button:hover,
+.contact-form-section button:hover {
+    background-color: #F2BD38;
+    color: #245C35;
+}
+
+/* HOME PAGE */
+.home-banner {
+    width: 100%;
+    max-width: 1100px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+.home-hero,
+.about-intro,
+.services-intro,
+.contact-intro {
+    background-color: #F3F7F1;
+    padding: 40px 25px;
+    text-align: center;
+    border-radius: 12px;
+    border-bottom: 5px solid #F2BD38;
+    margin-bottom: 30px;
+}
+
+.home-hero p,
+.home-about p,
+.products-intro p {
+    max-width: 750px;
+    margin: 15px auto;
+    color: #333333;
+    line-height: 1.8;
+}
+
+.home-about,
+.products-intro,
+.service-contact {
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+/* FLEXBOX FEATURE CARDS (HOME PAGE) */
+.features-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    margin: 35px auto;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    background: #FFFFFF;
+    flex: 1 1 280px;
+    max-width: 340px;
+    padding: 25px;
+    border-radius: 12px;
+    border-top: 5px solid #F2BD38;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+/* FLEXBOX PRODUCT CARDS (PRODUCTS PAGE) */
+.product-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.product-card {
+    background-color: #FFFFFF;
+    flex: 1 1 420px;
+    max-width: 500px;
+    border: 1px solid #E0E8E0;
+    border-top: 5px solid #F2BD38;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+}
+
+.product-image {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto 12px;
+}
+
+/* INTERACTIVE BOXES (HOME & PRODUCTS) */
+.why-choose,
+.product-finder,
+.products-message {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #F3F7F1;
+    border: 2px solid #F2BD38;
+    border-radius: 12px;
+    margin: 30px 0;
+}
+
+#reasonMessage,
+#productRecommendation,
+#formResponse {
+    color: #245C35;
+    font-weight: bold;
+    margin-top: 15px;
+    min-height: 24px;
+}
+
+/* ABOUT & SERVICES CARDS */
+.about-card,
+.service-card {
+    background-color: #F3F7F1;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-left: 5px solid #245C35;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* CONTACT PAGE */
+.contact-details,
+.contact-form-section {
+    background: #FFFFFF;
+    padding: 30px;
+    border-radius: 12px;
+    border-top: 5px solid #F2BD38;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    margin-bottom: 25px;
+}
+
+.contact-details p {
+    background: #F3F7F1;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 10px 0;
+    color: #333333;
+}
+
+.contact-form-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-form-section label {
+    font-weight: bold;
+    color: #245C35;
+}
+
+.contact-form-section input,
+.contact-form-section textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #CBD5C9;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+.whatsapp-button {
+    display: inline-block;
+    background-color: #25D366;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #245C35;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    color: #FFFFFF;
+    margin: 5px 0;
+}
+
+/* RESPONSIVE DESIGN FOR PHONES */
+@media screen and (max-width: 600px) {
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav a {
+        margin: 6px;
+        font-size: 14px;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    .product-card,
+    .feature-card {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    .why-choose button,
+    .product-finder button {
+        display: block;
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+/* SIGNATURE VISUAL: HAND-CODED FARM QUALITY SEAL */
+.farm-seal {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 20px;
+    background-color: #245C35;
+    color: #FFFFFF;
+    border: 5px double #F2BD38;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 6px 15px rgba(36, 92, 53, 0.25);
+}
+
+.seal-top {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #F2BD38;
+}
+
+.seal-main {
+    font-size: 30px;
+    font-weight: bold;
+    color: #FFFFFF;
+    margin: 4px 0;
+    letter-spacing: 2px;
+}
+
+.seal-bottom {
+    font-size: 10px;
+    color: #F3F7F1;
+}
